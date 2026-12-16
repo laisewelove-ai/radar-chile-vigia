@@ -1,6 +1,6 @@
 {
-  "ultima_checagem": "2026-12-15",
+  "ultima_checagem": "2026-12-16",
   "ultimo_estado": "alarme",
-  "ultimo_alarme_em": "2026-12-15T09:35:57-04:00",
-  "ultimo_alarme_assinatura": "3 de 13 câmeras estão paradas: Bajo Zero (desde 30/09), Vila Farellones (desde 11/11), La Góndola (desde 11/11). A transmissão saiu do ar e a imagem no site é a última que sobrou.|A captura de passagens de 12/2026 não está no site. Ela roda todo dia 1; rodar o workflow radar-monthly-flights.yml resolve."
+  "ultimo_alarme_em": "2026-12-16T02:51:37-04:00",
+  "ultimo_alarme_assinatura": "2 de 4 câmeras estão paradas: Bajo Zero (desde 30/09), La Góndola (desde 11/11). A transmissão saiu do ar e a imagem no site é a última que sobrou.|A captura de passagens de 12/2026 não está no site. Ela roda todo dia 1; rodar o workflow radar-monthly-flights.yml resolve.|A cotação está congelada desde 14/12 às 11:20 (40 horas) e o site mostra ela como se fosse de hoje."
 }
